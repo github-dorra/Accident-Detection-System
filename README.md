@@ -1,6 +1,6 @@
 # Accident Detection System
 
-**Last Updated: *7 June 2022***
+**Last Updated: **24 nouvembre 2025**
 
 1. Demonstration
 2. What is Accident Detection System?
@@ -26,7 +26,7 @@ An accident Detection System is designed to detect accidents via video or CCTV f
 
 ### Clone this repository
 
-`https://github.com/krishrustagi/Accident-Detection-System.git`
+`https://github.com/github-dorra/Accident-Detection-System.git`
 
 To install all the packages required to run this python program
 `pip install -r requirements.txt`
