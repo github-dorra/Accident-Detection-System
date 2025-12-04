@@ -1,0 +1,6 @@
+*.ipynb_checkpoints
+*__pycache__
+*data
+*mon_classifieur_accident_complet.h5
+
+
